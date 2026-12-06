@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { BRAND, CHECKOUT, MODULES, TOTAL_LESSONS } from '../config'
+import { CHECKOUT, MODULES, TOTAL_LESSONS } from '../config'
 import { useApp } from '../lib/app-state'
 
 export function Panel() {
@@ -8,10 +8,8 @@ export function Panel() {
 
   return (
     <>
-      <section className="hero">
-        <span className="badge light">{BRAND.instructor.toUpperCase()}</span>
-        <h1>{BRAND.courseTitle}</h1>
-        <p>{BRAND.tagline}</p>
+      <section className="hero-banner">
+        <img src="/banner-principal.jpg" alt="Cuerpo de Ensueño en la palma de tu mano" width="2172" height="724" />
       </section>
 
       <p className="eyebrow">MI PANEL</p>
